@@ -10,3 +10,17 @@ UART (Universal Asynchronous Receiver Transmitter) is a serial communication pro
 - Idle State: The line returns to HIGH (1).
 Conclusion
 UART enables asynchronous serial communication between two devices using a simple frame structure.
+Clock Divider Calculations
+System Clock Frequency = 50 MHz
+Formula:
+Clock Divider = Clock Frequency / Baud Rate
+1. For 9600 Baud Rate
+= 50,000,000 / 9600
+= 5208.3
+Approximate Divider = 5208
+2. For 115200 Baud Rate
+= 50,000,000 / 115200
+= 434.03
+Approximate Divider = 434
+Conclusion
+The clock divider controls the timing of UART data transmission. Different baud rates require different clock divider values.
