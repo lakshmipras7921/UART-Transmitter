@@ -17,7 +17,7 @@ A standard UART frame consists of:
 4. Stop Bit: HIGH (1), indicates the end of the frame.
 
 UART 8-Bit Frame Diagram
-"UART Frame Diagram" (UART_8bit_Frame_Diagram-3.png)
+![UART Frame Diagram](UART_8bit_Frame_Diagram-3.png)
 
 Baud Rate
 Baud rate is the number of signal symbols transmitted per second.
@@ -39,6 +39,7 @@ Approximate clock divider = 5208
 For 115200 baud:
 50,000,000 / 115200 = 434.03
 Approximate clock divider = 434
+
 Baud Rate Mismatch
 If the transmitter and receiver use different baud rates, data may be received incorrectly.
 Therefore, both devices should use matching baud rates.
