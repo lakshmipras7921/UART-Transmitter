@@ -1,6 +1,7 @@
 Week 1 – Understand the UART Protocol
 
 Introduction
+
 UART stands for Universal Asynchronous Receiver Transmitter.
 UART is a serial communication protocol used to transfer data between two devices. It sends data one bit at a time through a TX (Transmit) and RX (Receive) line.
 
