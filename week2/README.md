@@ -40,7 +40,13 @@ Test Case 3 – AA
 Project Files
 - "design.sv" – Complete UART transmitter design.
 - "testbench.sv" – UART transmitter testbench.
-- Simulation screenshots – Waveform results for three test cases.
+- Simulation screenshots – Waveform results for three test cases.Baud Generator Simulation Results
+
+The parameterized baud generator was successfully simulated at two baud rates.
+- 9600 baud: Measured tick period = 104160 ns.
+- 115200 baud: Measured tick period = 8680 ns.
+- Clock frequency = 50 MHz.
+- Both measured periods match the expected theoretical values.
 
 Conclusion week2,
-The 8-bit UART transmitter was designed using Verilog HDL and simulated using EDA Playground. Three different input data patterns (A5, 55, and AA) were tested to observe the UART transmission waveforms.
+The 8-bit UART transmitter was designed using Verilog HDL and simulated using EDA Playground. Three different input data patterns (A5, 55, and AA) were tested to observe the UART transmission waveforms.The baud generator periodic baud ticks for both tested baud rates
