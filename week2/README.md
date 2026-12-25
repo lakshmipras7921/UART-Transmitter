@@ -42,5 +42,5 @@ Project Files
 - "testbench.sv" – UART transmitter testbench.
 - Simulation screenshots – Waveform results for three test cases.
 
-Conclusion
+Conclusion week2,
 The 8-bit UART transmitter was designed using Verilog HDL and simulated using EDA Playground. Three different input data patterns (A5, 55, and AA) were tested to observe the UART transmission waveforms.
